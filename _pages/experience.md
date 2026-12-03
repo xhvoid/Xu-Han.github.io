@@ -13,9 +13,15 @@ My training combines electrical engineering, experimental physics, astrophysics 
 
 **March 2026–present · Munich University of Applied Sciences**
 
-My studies develop my optical-engineering background, including **optical design with Zemax** through Physical Optics and Modelling coursework, building on earlier independent exploration and practical use.
+In *Physical Optics and Modelling*, I used Zemax for optical design. I later used it to [reconstruct the OWL telescope optics]({{ '/projects/#elt-owl' | relative_url }}) from the published prescription.
 
 **Selected coursework:** Physical Optics and Modelling; Micro and Fiber Optics; Optical Measurement Technology; Laser Physics — Non-linear Optics — Ultrafast Optics; Semiconductor Optics and Components.
+
+#### Photonics laboratory
+
+**Micro and Fiber Optics** — Avalanche photodiodes (APDs) and photon statistics, laser spectrum measurement, laser interferometry, fibre coupling, fibre Bragg grating fabrication and characterisation, laser polarisation, and optical time-domain reflectometry (OTDR).
+
+**Laser Physics** — Pulse autocorrelation, beam quality (M²) measurement and nonlinear optics.
 
 ### M.Sc. Astrophysics — LMU Munich
 
@@ -49,12 +55,6 @@ My experimental thesis involved CAD design, 3D-printed fabrication, assembly, el
 Foundation in electronics, signals and systems, control systems and embedded systems.
 
 ## Laboratory and observatory experience
-
-### Photonics laboratory
-
-**Micro and Fiber Optics** — Avalanche photodiodes (APDs) and photon statistics, laser spectrum measurement, laser interferometry, fibre coupling, fibre Bragg grating fabrication and characterisation, laser polarisation, and optical time-domain reflectometry (OTDR).
-
-**Laser Physics** — Pulse autocorrelation, beam quality (M²) measurement and nonlinear optics.
 
 ### Astronomical instrumentation laboratory
 

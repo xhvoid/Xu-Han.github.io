@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-**Astronomical instrumentation · Wavefront sensing & control · Optical modelling**
+**Photonics · Optical modelling · Astronomical instrumentation**
 
-I am a Photonics M.Sc. student at Hochschule München and an Astrophysics graduate of LMU Munich, focusing on astronomical instrumentation, wavefront sensing and optical-system performance.
+I’m a Photonics MSc student at Hochschule München and an Astrophysics graduate of LMU Munich. I’ve carried out a range of experiments in photonics, fibre optics and laser physics.
 
 {% include portfolio-styles.html %}
 
