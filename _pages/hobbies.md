@@ -1,20 +1,28 @@
 ---
 permalink: /hobbies/
-title: "Hobbies"
-excerpt: "Astronomical photography and mountaineering, connected by a love of the night sky."
+title: "Mountains and the Night Sky"
+excerpt: "How looking for dark skies got me into mountaineering."
 author_profile: true
 ---
 
-My interests in the night sky and the mountains have always been connected.
+{% include photo-gallery-styles.html %}
 
-## Astronomical Photography
+<figure class="alpine-panorama">
+  <img src="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}" alt="Stars above the snow-covered ridges of the Allalingletscher" width="1616" height="1080">
+  <figcaption>Looking south over the Allalingletscher, 1 November 2024.</figcaption>
+</figure>
 
-Looking at the stars was the *initial perturbation* that set me on the path towards physics, mountaineering and photonics. This gallery brings together images from Wendelstein Observatory, my DSLR astrophotography and nights under alpine skies.
+Looking at the stars was the *initial perturbation* that set me on the path towards physics, mountaineering and photonics.
 
-[Explore astronomical photography →]({{ '/hobbies/astronomical-photography/' | relative_url }})
+I first went up into the mountains to get away from the city lights and find a wide, unobstructed field of view. Somewhere along the way I got just as interested in the mountains.
 
-## Mountaineering
-
-I first started climbing mountains for a simple reason: to find a place with a sufficiently dark sky and a wide, unobstructed field of view for stargazing. These photographs capture alpine ridges and rock routes, often shared with friends.
-
-[Explore mountaineering →]({{ '/hobbies/mountaineering/' | relative_url }})
+<nav class="album-links" aria-label="Photo galleries">
+  <a id="astronomical-photography" href="{{ '/hobbies/astronomical-photography/' | relative_url }}">
+    <img src="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}" alt="The Milky Way over Großglockner" width="3000" height="4000">
+    Astronomy &amp; Astrophotography
+  </a>
+  <a id="mountaineering" href="{{ '/hobbies/mountaineering/' | relative_url }}">
+    <img src="{{ '/images/mountaineering/monch-sudostgrat.jpg' | relative_url }}" alt="A climber on the southeast ridge of the Mönch" width="6240" height="4160">
+    Mountaineering &amp; Alpine Exploration
+  </a>
+</nav>

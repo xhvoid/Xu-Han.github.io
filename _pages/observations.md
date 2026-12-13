@@ -1,81 +1,62 @@
 ---
 permalink: /hobbies/astronomical-photography/
-title: "Astronomical Photography"
-excerpt: "The initial perturbation: looking at the stars, from Wendelstein Observatory to alpine night skies."
+title: "Astronomy & Astrophotography"
+excerpt: "Alpine skies, DSLR astrophotography and observations with the 43 cm telescope at Wendelstein."
 author_profile: true
 ---
-
-[Hobbies]({{ '/hobbies/' | relative_url }}) / Astronomical Photography
-
-Looking at the stars was the *initial perturbation* that set me on the path towards physics, mountaineering and photonics.
-
-This gallery brings together my participation in observing and image processing at **Wendelstein Observatory** and my **personal astronomical photography**.
 
 {% include photo-gallery-styles.html %}
 
 <nav class="gallery-jump" aria-label="Gallery sections">
+  <a href="{{ '/hobbies/' | relative_url }}">← Hobbies</a>
+  <a href="#under-alpine-skies">Under Alpine Skies</a>
+  <a href="#personal-astrophotography">Personal Astrophotography</a>
   <a href="#wendelstein-observatory">Wendelstein Observatory</a>
-  <a href="#personal-astrophotography">Personal astrophotography</a>
 </nav>
 
-## Wendelstein Observatory
+## Under Alpine Skies
 
-I participated in both observing and image processing for these images, using the observatory's 43 cm telescope.
+I took the first photo with a compact camera and the second with my phone. Both are 30-second exposures.
 
-<div class="photo-gallery">
+<div class="photo-gallery alpine-pair">
 <figure>
-  <a class="gallery-photo" href="{{ '/images/observations/m33-43cm.png' | relative_url }}">
-    <img data-src="{{ '/images/observations/m33-43cm.png' | relative_url }}" alt="M33 — Triangulum Galaxy" width="2000" height="2000" loading="lazy" decoding="async">
-    <noscript><img src="{{ '/images/observations/m33-43cm.png' | relative_url }}" alt="M33 — Triangulum Galaxy" width="2000" height="2000" loading="lazy"></noscript>
+  <a class="gallery-photo" href="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}">
+    <img data-src="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}" alt="Night sky above snow-covered mountains over the Allalingletscher, looking south" width="1616" height="1080" loading="lazy" decoding="async">
+    <noscript><img src="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}" alt="Night sky above snow-covered mountains over the Allalingletscher, looking south" width="1616" height="1080" loading="lazy"></noscript>
   </a>
   <figcaption>
-    <h3>M33 — Triangulum Galaxy</h3>
-    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
-    
-    <a class="gallery-original" href="{{ '/images/observations/m33-43cm.png' | relative_url }}">View full-resolution image</a>
+    <h3>Night sky over the Allalingletscher</h3>
+    <div class="gallery-meta"><span><strong>Camera:</strong> Sony DSC-RX100M6.</span>
+      <span><strong>Lens:</strong> 9 mm at f/2.8.</span>
+      <span><strong>Exposure:</strong> 30 s.</span>
+      <span><strong>ISO:</strong> 2000.</span>
+      <span><strong>Date:</strong> 1 November 2024.</span></div>
+    <p class="gallery-note">Looking south over the Allalingletscher in early November.</p>
+    <a class="gallery-original" href="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}">View full-resolution image</a>
   </figcaption>
 </figure>
 
 <figure>
-  <a class="gallery-photo" href="{{ '/images/observations/m42-43cm.jpg' | relative_url }}">
-    <img data-src="{{ '/images/observations/m42-43cm.jpg' | relative_url }}" alt="M42 — Orion Nebula" width="1846" height="1935" loading="lazy" decoding="async">
-    <noscript><img src="{{ '/images/observations/m42-43cm.jpg' | relative_url }}" alt="M42 — Orion Nebula" width="1846" height="1935" loading="lazy"></noscript>
+  <a class="gallery-photo" href="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}">
+    <img data-src="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}" alt="The Milky Way above mountain silhouettes at Großglockner" width="3000" height="4000" loading="lazy" decoding="async">
+    <noscript><img src="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}" alt="The Milky Way above mountain silhouettes at Großglockner" width="3000" height="4000" loading="lazy"></noscript>
   </a>
   <figcaption>
-    <h3>M42 — Orion Nebula</h3>
-    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
-    
-    <a class="gallery-original" href="{{ '/images/observations/m42-43cm.jpg' | relative_url }}">View full-resolution image</a>
-  </figcaption>
-</figure>
-
-<figure>
-  <a class="gallery-photo" href="{{ '/images/observations/bubble-43cm.webp' | relative_url }}">
-    <img data-src="{{ '/images/observations/bubble-43cm.webp' | relative_url }}" alt="Bubble Nebula" width="1440" height="1287" loading="lazy" decoding="async">
-    <noscript><img src="{{ '/images/observations/bubble-43cm.webp' | relative_url }}" alt="Bubble Nebula" width="1440" height="1287" loading="lazy"></noscript>
-  </a>
-  <figcaption>
-    <h3>Bubble Nebula</h3>
-    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
-    <a class="gallery-original" href="{{ '/images/observations/bubble-43cm.webp' | relative_url }}">View full-resolution image</a>
-  </figcaption>
-</figure>
-<figure>
-  <a class="gallery-photo" href="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}">
-    <img data-src="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}" alt="Dumbbell Nebula" width="1500" height="1500" loading="lazy" decoding="async">
-    <noscript><img src="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}" alt="Dumbbell Nebula" width="1500" height="1500" loading="lazy"></noscript>
-  </a>
-  <figcaption>
-    <h3>Dumbbell Nebula</h3>
-    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
-    <a class="gallery-original" href="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}">View full-resolution image</a>
+    <h3>Milky Way over Großglockner</h3>
+    <div class="gallery-meta"><span><strong>Camera:</strong> Xiaomi 2107113SG.</span>
+      <span><strong>Lens:</strong> 5.96 mm at f/1.75.</span>
+      <span><strong>Exposure:</strong> 30 s.</span>
+      <span><strong>ISO:</strong> 6400.</span>
+      <span><strong>Date:</strong> 7 September 2026.</span></div>
+    <p class="gallery-note">The Milky Way over Großglockner, Austria.</p>
+    <a class="gallery-original" href="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}">View full-resolution image</a>
   </figcaption>
 </figure>
 </div>
 
-## Personal astrophotography
+## Personal Astrophotography
 
-Images made with my Canon EOS 250D, Sony DSC-RX100M6 and a Xiaomi smartphone, from wide-field views of the Milky Way and Orion to nebulae and alpine nightscapes. Capture settings are listed where available.
+I took these with my Canon EOS 250D.
 
 <div class="photo-gallery">
 <figure>
@@ -101,7 +82,6 @@ Images made with my Canon EOS 250D, Sony DSC-RX100M6 and a Xiaomi smartphone, fr
     <div class="gallery-meta"><span><strong>Camera:</strong> Canon EOS 250D.</span>
       <span><strong>Lens:</strong> 18 mm at f/4.</span>
       <span><strong>Exposure:</strong> 30 × 180 s · 90 min total.</span></div>
-    
     <a class="gallery-original" href="{{ '/images/observations/milky-way-eos250d.jpg' | relative_url }}">View full-resolution image</a>
   </figcaption>
 </figure>
@@ -117,7 +97,6 @@ Images made with my Canon EOS 250D, Sony DSC-RX100M6 and a Xiaomi smartphone, fr
       <span><strong>Lens:</strong> 50 mm at f/2.8.</span>
       <span><strong>Exposure:</strong> 180 × 60 s · 3 h total.</span>
       <span><strong>ISO:</strong> 6400.</span></div>
-    
     <a class="gallery-original" href="{{ '/images/observations/orion-eos250d.jpg' | relative_url }}">View full-resolution image</a>
   </figcaption>
 </figure>
@@ -138,42 +117,62 @@ Images made with my Canon EOS 250D, Sony DSC-RX100M6 and a Xiaomi smartphone, fr
     <a class="gallery-original" href="{{ '/images/observations/eagle-omega-eos250d.jpg' | relative_url }}">View full-resolution image</a>
   </figcaption>
 </figure>
+</div>
+
+## Wendelstein Observatory
+
+I took part in the observations with the 43 cm telescope and in processing the images.
+
+<div class="photo-gallery">
 <figure>
-  <a class="gallery-photo" href="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}">
-    <img data-src="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}" alt="Night sky above snow-covered mountains over the Allalingletscher, looking south" width="1616" height="1080" loading="lazy" decoding="async">
-    <noscript><img src="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}" alt="Night sky above snow-covered mountains over the Allalingletscher, looking south" width="1616" height="1080" loading="lazy"></noscript>
+  <a class="gallery-photo" href="{{ '/images/observations/m33-43cm.png' | relative_url }}">
+    <img data-src="{{ '/images/observations/m33-43cm.png' | relative_url }}" alt="M33 — Triangulum Galaxy" width="2000" height="2000" loading="lazy" decoding="async">
+    <noscript><img src="{{ '/images/observations/m33-43cm.png' | relative_url }}" alt="M33 — Triangulum Galaxy" width="2000" height="2000" loading="lazy"></noscript>
   </a>
   <figcaption>
-    <h3>Night sky over the Allalingletscher</h3>
-    <div class="gallery-meta"><span><strong>Camera:</strong> Sony DSC-RX100M6.</span>
-      <span><strong>Lens:</strong> 9 mm at f/2.8.</span>
-      <span><strong>Exposure:</strong> 30 s.</span>
-      <span><strong>ISO:</strong> 2000.</span>
-      <span><strong>Date:</strong> 1 November 2024.</span></div>
-    <p class="gallery-note">Looking south over the Allalingletscher in early November.</p>
-    <a class="gallery-original" href="{{ '/images/observations/allalingletscher-night-sky.jpg' | relative_url }}">View full-resolution image</a>
+    <h3>M33 — Triangulum Galaxy</h3>
+    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
+    <a class="gallery-original" href="{{ '/images/observations/m33-43cm.png' | relative_url }}">View full-resolution image</a>
   </figcaption>
 </figure>
+
 <figure>
-  <a class="gallery-photo" href="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}">
-    <img data-src="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}" alt="The Milky Way above mountain silhouettes at Großglockner" width="3000" height="4000" loading="lazy" decoding="async">
-    <noscript><img src="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}" alt="The Milky Way above mountain silhouettes at Großglockner" width="3000" height="4000" loading="lazy"></noscript>
+  <a class="gallery-photo" href="{{ '/images/observations/m42-43cm.jpg' | relative_url }}">
+    <img data-src="{{ '/images/observations/m42-43cm.jpg' | relative_url }}" alt="M42 — Orion Nebula" width="1846" height="1935" loading="lazy" decoding="async">
+    <noscript><img src="{{ '/images/observations/m42-43cm.jpg' | relative_url }}" alt="M42 — Orion Nebula" width="1846" height="1935" loading="lazy"></noscript>
   </a>
   <figcaption>
-    <h3>Milky Way over Großglockner</h3>
-    <div class="gallery-meta"><span><strong>Camera:</strong> Xiaomi 2107113SG.</span>
-      <span><strong>Lens:</strong> 5.96 mm at f/1.75.</span>
-      <span><strong>Exposure:</strong> 30 s.</span>
-      <span><strong>ISO:</strong> 6400.</span>
-      <span><strong>Date:</strong> 7 September 2026.</span></div>
-    <p class="gallery-note">The Milky Way over Großglockner, Austria.</p>
-    <a class="gallery-original" href="{{ '/images/observations/grossglockner-milky-way.jpg' | relative_url }}">View full-resolution image</a>
+    <h3>M42 — Orion Nebula</h3>
+    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
+    <a class="gallery-original" href="{{ '/images/observations/m42-43cm.jpg' | relative_url }}">View full-resolution image</a>
+  </figcaption>
+</figure>
+
+<figure>
+  <a class="gallery-photo" href="{{ '/images/observations/bubble-43cm.webp' | relative_url }}">
+    <img data-src="{{ '/images/observations/bubble-43cm.webp' | relative_url }}" alt="Bubble Nebula" width="1440" height="1287" loading="lazy" decoding="async">
+    <noscript><img src="{{ '/images/observations/bubble-43cm.webp' | relative_url }}" alt="Bubble Nebula" width="1440" height="1287" loading="lazy"></noscript>
+  </a>
+  <figcaption>
+    <h3>Bubble Nebula</h3>
+    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
+    <a class="gallery-original" href="{{ '/images/observations/bubble-43cm.webp' | relative_url }}">View full-resolution image</a>
+  </figcaption>
+</figure>
+
+<figure>
+  <a class="gallery-photo" href="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}">
+    <img data-src="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}" alt="Dumbbell Nebula" width="1500" height="1500" loading="lazy" decoding="async">
+    <noscript><img src="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}" alt="Dumbbell Nebula" width="1500" height="1500" loading="lazy"></noscript>
+  </a>
+  <figcaption>
+    <h3>Dumbbell Nebula</h3>
+    <div class="gallery-meta"><span><strong>Telescope:</strong> 43 cm telescope, Wendelstein Observatory.</span></div>
+    <a class="gallery-original" href="{{ '/images/observations/dumbbell-43cm.png' | relative_url }}">View full-resolution image</a>
   </figcaption>
 </figure>
 </div>
 
-Select **View full-resolution image** to open each photograph. The Orion image is a high-quality JPEG at its original pixel dimensions; the other photographs retain their original files.
-
-[Explore my mountaineering gallery]({{ '/hobbies/mountaineering/' | relative_url }}) · [Explore my research and laboratory experience]({{ '/experience/' | relative_url }})
+[Mountaineering & Alpine Exploration →]({{ '/hobbies/mountaineering/' | relative_url }}) · [Laboratory and observatory experience]({{ '/experience/#laboratory-and-observatory-experience' | relative_url }})
 
 {% include photo-gallery-lazy.html %}

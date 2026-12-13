@@ -54,7 +54,4 @@ My instrumental lab work at LMU covered various techniques of astronomical obser
 
 ## Hobbies
 
-Looking at the stars was the *initial perturbation* that set me on the path towards physics, mountaineering and photonics. My interest in astronomical photography takes me from observatory telescopes to dark alpine skies; mountaineering began as a way to reach those skies.
-
-[Explore my hobbies]({{ '/hobbies/' | relative_url }}): [Astronomical Photography]({{ '/hobbies/astronomical-photography/' | relative_url }}) · [Mountaineering]({{ '/hobbies/mountaineering/' | relative_url }})
-
+[Mountains and the Night Sky]({{ '/hobbies/' | relative_url }}) · [Astronomy & Astrophotography]({{ '/hobbies/astronomical-photography/' | relative_url }}) · [Mountaineering]({{ '/hobbies/mountaineering/' | relative_url }})
