@@ -10,7 +10,9 @@ redirect_from:
 
 **Photonics · Optical modelling · Astronomical instrumentation**
 
-I’m a Photonics MSc student at Hochschule München and an Astrophysics graduate of LMU Munich. I’ve carried out a range of experiments in photonics, fibre optics and laser physics.
+I’m a Photonics MSc student at Hochschule München and an Astrophysics graduate of LMU Munich. My work combines optical modelling with lab experiments in photonics, fibre optics and laser physics.
+
+I’d like to work on astronomical instruments, from optical design to integration and testing at observatories.
 
 {% include portfolio-styles.html %}
 
@@ -25,9 +27,9 @@ I’m a Photonics MSc student at Hochschule München and an Astrophysics graduat
 
 <div class="portfolio-highlights">
   <article class="portfolio-highlight portfolio-highlight--featured">
-    <span class="portfolio-kicker">Featured · Current independent project</span>
+    <span class="portfolio-kicker">Independent project</span>
     <h3><a href="{{ '/projects/#adaptive-optics' | relative_url }}">Wavefront sensing &amp; AO</a></h3>
-    <p>I model how a Shack–Hartmann sensor measures a distorted wavefront and how a deformable mirror corrects it. I use the simulation to study how detector noise and feedback delay affect the final image.</p>
+    <p>I use my Shack–Hartmann simulation to study how detector noise and feedback delay affect image quality.</p>
     <a class="btn" href="https://xhvoid.github.io/Shack-Hartmann-AO-Simulation/">Open AO Explorer</a>
   </article>
   <article class="portfolio-highlight">
@@ -44,13 +46,18 @@ I’m a Photonics MSc student at Hochschule München and an Astrophysics graduat
 
 [Explore the projects and supporting work]({{ '/projects/' | relative_url }})
 
-<a id="from-measurements-to-astronomical-instruments"></a>
+<a id="from-measurements-to-astronomical-instruments" style="scroll-margin-top: 5rem"></a><a id="my-roadmap-in-astronomy" style="scroll-margin-top: 5rem"></a>
 
-## My roadmap in Astronomy
+## My path in astronomy
+{: style="scroll-margin-top: 5rem" }
 
-During my bachelor thesis, I built a charge-measurement experiment setup, from CAD drawings and 3D-printed parts to the electronic readout, the aim was to investigate the granulate growth in planet formation. At LMU my research focused on large scale structure and cosmology. I developed a void finder algorithm for 2D full-sky weak-lensing maps and followed the analysis from simulation to posterior.
+For my bachelor’s thesis, I built an apparatus to measure the charge on individual grains after collisions. I worked on everything from the CAD drawings and 3D-printed parts to the electronic readout. The aim was to investigate how dust grains grow in the early stages of planet formation.
 
-My instrumental lab work at LMU covered various techniques of astronomical observation. I also studied large telescope systems in an advanced seminar. I chose the Photonics MSc at Hochschule München for systematic training in optics and photonics, also for more hands-on experience in the lab.&#x20;
+At LMU, my research focused on large-scale structure and cosmology. I developed a void finder for 2D full-sky weak-lensing maps and followed the analysis from simulation to posterior. I also learned several observing techniques in the instrumental lab and studied large telescopes in an advanced seminar.
+
+After graduating from LMU, I spent some time away from astronomy. I chose the Photonics MSc at Hochschule München for systematic training in optical engineering and photonics and more hands-on experience in the lab.
+
+I found my way back to astronomy through photonics. I started comparing the strengths and limitations of different telescope designs. I also learned adaptive optics in depth and developed my own AO simulation. In fibre optics, laser physics and optical measurement, I was especially interested in how new techniques could make astronomical measurements more precise and new observations possible.
 
 ## Hobbies
 
