@@ -9,6 +9,7 @@ author_profile: true
 
 - [Home]({{ '/' | relative_url }})
 - [Projects]({{ '/projects/' | relative_url }})
+- [Talks & Presentations]({{ '/talks/' | relative_url }})
 - [Experience]({{ '/experience/' | relative_url }})
 - [CV]({{ '/cv/' | relative_url }})
 - [Hobbies]({{ '/hobbies/' | relative_url }})

@@ -1,0 +1,74 @@
+# Use the same slug for files/talks/<slug>.pdf and images/talks/<slug>.png.
+# Quote ISO dates. A year alone is sufficient when the day is unknown.
+- slug: espresso-calibration
+  date: "2026"
+  title: Doppler-Free Atomic References for Astronomical Spectrograph Calibration
+  institution: Hochschule München
+  context: Optical Measurement Technology
+  type: Technical course presentation and independent literature study
+  abstract: >-
+    How can we tell a stellar Doppler shift from instrumental drift?
+    I explain how Doppler-free rubidium spectroscopy stabilises the seed laser
+    of an electro-optic frequency comb. I then follow the light through the
+    blue and red arms of ESPRESSO at the Very Large Telescope and show how
+    the comb lines give each detector pixel a wavelength. In the published
+    tests, the two pupil slices of a single fibre sometimes gave different
+    wavelengths for the same line. I discuss these systematic errors and the
+    long-term stability needed to search for redshift drift with ANDES on the ELT.
+  topics: [Atomic spectroscopy, Astrocombs, Wavelength calibration]
+  pages: 10
+  figure:
+    page: 3
+    width: 827
+    height: 375
+    alt: ESPRESSO optical layout showing the échelle grating, dichroic and separate blue and red cameras.
+    caption: ESPRESSO optical layout. Pepe et al. (2021), Fig. 3, after González Hernández et al. (2018).
+
+- slug: watershed-on-the-curved-sky
+  date: "2024-11-14"
+  title: Watershed on the curved sky
+  institution: LMU Munich
+  context: ORIGINS Lensing Day
+  type: Contributed talk on my MSc research
+  abstract: >-
+    For my astrophysics master’s thesis, I developed a watershed void finder
+    for full-sky weak-lensing convergence maps. Starting at local minima, the
+    algorithm grows neighbouring regions until they meet. In simulated maps,
+    galaxy shape noise split some voids into smaller ones, while stronger
+    smoothing erased small voids. I compared convergence profiles measured
+    from void centres and from their boundaries, then applied the method to
+    DES Year 3 maps with a mask cut. Using Gaussian-process emulators trained
+    on CosmoGridV1 simulations, I studied how void sizes and ellipticities
+    constrain Ωₘ and σ₈.
+  topics: [Weak lensing, Watershed segmentation, Cosmology]
+  pages: 18
+  figure:
+    page: 7
+    width: 767
+    height: 767
+    alt: Red watershed boundaries enclosing local minima on a simulated weak-lensing convergence map.
+    caption: Watershed boundaries on a simulated convergence map from Takahashi et al. (2017).
+
+- slug: telescope-optics
+  date: "2022-11-22"
+  title: "Exploring Telescope Optics: How Do the Largest Optical Systems Work?"
+  institution: LMU Munich
+  context: Advanced Astrophysical Seminar
+  type: Course presentation supervised by Dr. Frank Grupp (USM)
+  abstract: >-
+    The position of a telescope’s focus determines where the instruments
+    can sit. I compared Newtonian, Cassegrain, Nasmyth and Coudé layouts
+    and looked at how three-mirror designs correct aberrations over a wide
+    field. I then discussed how diffraction and atmospheric turbulence
+    shape the image of a star, and how wavefront sensors, deformable mirrors
+    and laser guide stars work together in adaptive optics. I used the VLT,
+    Keck and the Large Binocular Telescope as examples before looking at
+    the designs proposed for the ELT, TMT and GMT.
+  topics: [Telescope optics, Image quality, Adaptive optics]
+  pages: 27
+  figure:
+    page: 12
+    width: 819
+    height: 589
+    alt: Light from a telescope split between a science camera and a wavefront sensor that feeds corrections back to the deformable mirror.
+    caption: Adaptive optics on a ground-based telescope. Diagram by ESO.

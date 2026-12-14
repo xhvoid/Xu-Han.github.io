@@ -1,16 +1,46 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: single
+title: "Talks & Presentations"
 permalink: /talks/
+excerpt: "Xu Han’s research talks, seminars and course presentations in astrophysics, optics and astronomical instrumentation."
 author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% include talks-styles.html %}
+{% assign presentations = site.data.presentations | sort: 'date' | reverse %}
+{% for talk in presentations %}
+  {% assign pdf = '/files/talks/' | append: talk.slug | append: '.pdf' | relative_url %}
+  {% assign thumbnail = '/images/talks/' | append: talk.slug | append: '.png' | relative_url %}
+  <article class="talk-entry" id="{{ talk.slug }}" aria-labelledby="{{ talk.slug }}-title">
+    <header>
+      <p class="talk-venue">
+        <time datetime="{{ talk.date }}">{% if talk.date.size == 4 %}{{ talk.date }}{% else %}{{ talk.date | date: "%-d %B %Y" }}{% endif %}</time>
+        <span>{{ talk.institution | escape }}</span>
+        <span>{{ talk.context | escape }}</span>
+      </p>
+      <h2 id="{{ talk.slug }}-title">{{ talk.title | escape }}</h2>
+      <p class="talk-type">{{ talk.type | escape }}</p>
+    </header>
+    <div class="talk-body">
+      <figure>
+        <a href="{{ thumbnail }}" title="{{ talk.figure.caption | escape }}"
+           aria-label="Enlarge figure from slide {{ talk.figure.page }} of {{ talk.title | escape }}">
+          <img src="{{ thumbnail }}" alt="{{ talk.figure.alt | escape }}"
+               width="{{ talk.figure.width }}" height="{{ talk.figure.height }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+        </a>
+        <figcaption>Slide {{ talk.figure.page }} · {{ talk.figure.caption | escape }}</figcaption>
+      </figure>
+      <div>
+        <p class="talk-abstract">{{ talk.abstract | escape }}</p>
+        <ul class="talk-topics" aria-label="Topics">
+          {% for topic in talk.topics %}<li>{{ topic | escape }}</li>{% endfor %}
+        </ul>
+        <div class="talk-links">
+          <a href="{{ pdf }}" target="_blank" rel="noopener" aria-label="View PDF of {{ talk.title | escape }}">View PDF</a>
+          <a href="{{ pdf }}" download="{{ talk.slug }}.pdf" aria-label="Download PDF of {{ talk.title | escape }}">Download PDF</a>
+          <span>{{ talk.pages }} slides</span>
+        </div>
+      </div>
+    </div>
+  </article>
 {% endfor %}
