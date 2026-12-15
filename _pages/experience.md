@@ -36,7 +36,7 @@ Research training in cosmology, quantitative data analysis and astronomical inst
 #### Advanced seminar · November 2022
 {: #telescope-optics-seminar}
 
-Dr. Frank Grupp (USM / LMU Munich) supervised my 45-minute course presentation, *Exploring Telescope Optics: How Do the Largest Optical Systems Work?* The talk was followed by 15 minutes of questions. I spent a month studying telescope layouts, from Cassegrain designs to three-mirror systems, with the VLT and Keck among my examples. I also covered how aberrations and diffraction shape the image, and how laser guide stars are used for wavefront sensing.
+Dr. Frank Grupp (USM / LMU Munich) supervised my 45-minute course presentation, [*Exploring Telescope Optics: How Do the Largest Optical Systems Work?*]({{ '/talks/#telescope-optics' | relative_url }}) The talk was followed by 15 minutes of questions. I spent a month studying telescope layouts, from Cassegrain designs to three-mirror systems, with the VLT and Keck among my examples. I also covered how aberrations and diffraction shape the image, and how laser guide stars are used for wavefront sensing.
 
 ### B.Sc. Physics — University of Duisburg-Essen
 
@@ -71,9 +71,10 @@ I observed with the **43 cm telescope** at **Wendelstein Observatory** and proce
 
 ## Talks, workshops and schools
 
+- **Optical Measurement Technology, Hochschule München** — [*Doppler-Free Atomic References for Astronomical Spectrograph Calibration*]({{ '/talks/#espresso-calibration' | relative_url }}). Course presentation based on my literature review of ESPRESSO calibration, 2026.
 - **MAVIS 2026 workshop** — Participant; September 2026.
 - **Tonale Winter School on Cosmology** — Participant; December 2024.
-- **ORIGINS Lensing Day** — November 2024; contributed talk: [*Watershed on the curved sky*](https://indico.ph.tum.de/event/7717/timetable/?view=standard#12-watershed-on-the-curved-sky).
+- **[ORIGINS Lensing Day](https://indico.ph.tum.de/event/7717/timetable/?view=standard#12-watershed-on-the-curved-sky)** — [*Watershed on the curved sky*]({{ '/talks/#watershed-on-the-curved-sky' | relative_url }}). Contributed talk, November 2024.
 - **Cambridge-LMU Cosmology Meeting** — Participant; December 2023.
 
 ## Tools and methods
