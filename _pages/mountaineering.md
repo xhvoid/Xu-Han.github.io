@@ -31,7 +31,7 @@ I like spending several days in the mountains, well away from cities and artific
 
 ## Selected Climbs
 
-I particularly enjoy exploring less travelled routes. I usually start with a map and adjust my plans along the way as I get a better look at the terrain and the snow conditions.
+What fascinates me about independent mountaineering is the complexity of navigating a constantly changing environment with incomplete information and limited resources. I particularly enjoy exploring less-travelled routes, developing my own plans from maps, terrain models, and weather forecasts, and adapting them through continuous observation, risk assessment, and decision-making in the field. For me, mountaineering is not simply about reaching a summit, but about understanding and exploring the natural world.
 
 <div class="photo-gallery mountain-gallery climbs">
 <figure>
