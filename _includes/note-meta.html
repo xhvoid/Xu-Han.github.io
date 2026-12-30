@@ -1,0 +1,5 @@
+<div class="note-meta">
+  <strong>{{ include.note.kind | escape }}</strong>
+  {% if include.note.topic %}<span>{{ include.note.topic | escape }}</span>{% endif %}
+  {% if include.note.date and page.layout != "note" %}<time datetime="{{ include.note.date | date: '%Y-%m-%d' }}">{{ include.note.date | date: '%-d %B %Y' }}</time>{% endif %}
+</div>

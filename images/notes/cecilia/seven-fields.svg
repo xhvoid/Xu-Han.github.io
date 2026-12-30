@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="333" viewBox="0 0 510 333" font-size="16" font-family="Helvetica,Arial,sans-serif" fill="#28414f" role="img" aria-labelledby="title description">
+<title id="title">Median position error by star field</title><desc id="description">Median radial errors on held-out stars, in milliarcseconds. Each field was excluded in turn from the calibration.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="13.00" cy="17.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<text x="27.00" y="22.00" text-anchor="start" font-size="16" fill="#a54b24" font-weight="400">Fixed distortion + colour</text>
+<circle cx="257.00" cy="17.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+<text x="270.00" y="22.00" text-anchor="start" font-size="16" fill="#00668b" font-weight="400">Adding geometric refraction</text>
+<line x1="131.60" x2="131.60" y1="40.00" y2="272.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="131.60" y="295.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">200</text>
+<line x1="210.60" x2="210.60" y1="40.00" y2="272.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="210.60" y="295.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">250</text>
+<line x1="289.60" x2="289.60" y1="40.00" y2="272.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="289.60" y="295.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">300</text>
+<line x1="368.60" x2="368.60" y1="40.00" y2="272.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="368.60" y="295.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">350</text>
+<line x1="447.60" x2="447.60" y1="40.00" y2="272.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="447.60" y="295.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">400</text>
+<g><title>K2-29 · 226.9 to 207.6 mas</title>
+<text x="94.00" y="62.00" text-anchor="end" font-size="16" fill="#28414f" font-weight="400">K2-29</text>
+<line x1="143.68" x2="174.08" y1="57.00" y2="57.00" stroke="#97aebb" stroke-width="2.4"/>
+<circle cx="174.08" cy="57.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<circle cx="143.68" cy="57.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>HAT-P-68 · 242.2 to 216.6 mas</title>
+<text x="94.00" y="95.00" text-anchor="end" font-size="16" fill="#28414f" font-weight="400">HAT-P-68</text>
+<line x1="157.83" x2="198.27" y1="90.00" y2="90.00" stroke="#97aebb" stroke-width="2.4"/>
+<circle cx="198.27" cy="90.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<circle cx="157.83" cy="90.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>WASP-36 · 259.7 to 199.3 mas</title>
+<text x="94.00" y="128.00" text-anchor="end" font-size="16" fill="#28414f" font-weight="400">WASP-36</text>
+<line x1="130.47" x2="225.99" y1="123.00" y2="123.00" stroke="#97aebb" stroke-width="2.4"/>
+<circle cx="225.99" cy="123.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<circle cx="130.47" cy="123.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>WASP-12 · 319.0 to 291.8 mas</title>
+<text x="94.00" y="161.00" text-anchor="end" font-size="16" fill="#28414f" font-weight="400">WASP-12</text>
+<line x1="276.72" x2="319.61" y1="156.00" y2="156.00" stroke="#97aebb" stroke-width="2.4"/>
+<circle cx="319.61" cy="156.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<circle cx="276.72" cy="156.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>TOI-2570 · 339.7 to 289.3 mas</title>
+<text x="94.00" y="194.00" text-anchor="end" font-size="16" fill="#28414f" font-weight="400">TOI-2570</text>
+<line x1="272.70" x2="352.32" y1="189.00" y2="189.00" stroke="#97aebb" stroke-width="2.4"/>
+<circle cx="352.32" cy="189.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<circle cx="272.70" cy="189.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>Qatar-4 · 345.5 to 292.0 mas</title>
+<text x="94.00" y="227.00" text-anchor="end" font-size="16" fill="#28414f" font-weight="400">Qatar-4</text>
+<line x1="276.91" x2="361.52" y1="222.00" y2="222.00" stroke="#97aebb" stroke-width="2.4"/>
+<circle cx="361.52" cy="222.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<circle cx="276.91" cy="222.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>TrES-5 · 408.3 to 313.4 mas</title>
+<text x="94.00" y="260.00" text-anchor="end" font-size="16" fill="#28414f" font-weight="400">TrES-5</text>
+<line x1="310.81" x2="460.75" y1="255.00" y2="255.00" stroke="#97aebb" stroke-width="2.4"/>
+<circle cx="460.75" cy="255.00" r="5" fill="white" stroke="#a54b24" stroke-width="2.2"/>
+<circle cx="310.81" cy="255.00" r="5" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<text x="275.00" y="324.00" text-anchor="middle" font-size="16" fill="#28414f" font-weight="600">Median position error (mas)</text>
+</svg>

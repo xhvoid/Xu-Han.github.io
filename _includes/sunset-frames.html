@@ -1,0 +1,44 @@
+<style>
+  .sun-series { display: block; margin: 1.4rem 0; max-width: 32rem; }
+  .sun-frames { position: relative; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: .75rem .4rem; }
+  .sun-frames input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .sun-frames label { grid-row: 2; cursor: pointer; margin: 0; padding: 2px; border: 2px solid transparent; border-radius: 5px; }
+  .sun-frames input:checked + label { border-color: #005b82; }
+  .sun-frames label:hover { background: #d6e5ec; }
+  .sun-frames input:focus-visible + label { outline: 2px solid #005b82; outline-offset: 2px; }
+  .sun-frames img { display: block; margin: 0; width: 100%; height: auto; border-radius: 2px; }
+  .sun-panel { display: none; grid-area: 1 / 1 / 2 / -1; grid-template-columns: 39% 1fr; gap: 1.2rem; align-items: center; }
+  .sun-frames input:checked + label + .sun-panel { display: grid; }
+  .sun-panel dl { margin: 0; font-size: .88rem; font-variant-numeric: tabular-nums; }
+  .sun-panel dl div { display: flex; justify-content: space-between; gap: .35rem; padding: .3em 0; border-bottom: 1px solid #dce1e4; }
+  .sun-panel dt, .sun-panel dd { margin: 0; padding: 0; font-weight: normal; }
+  .sun-panel dd { white-space: nowrap; }
+  .sun-panel .sun-measurement > * { font-weight: bold; color: #005b82; }
+  .sun-series figcaption { margin-top: .55rem; font-size: .78rem; color: #52616c; line-height: 1.45; }
+  @media (max-width: 580px) {
+    .sun-panel { grid-template-columns: 1fr; gap: .5rem; }
+    .sun-panel img { width: min(100%, 12rem); margin: auto; }
+    .sun-frames { column-gap: .12rem; }
+    .sun-frames label { padding: 1px; }
+  }
+</style>
+<figure class="sun-series">
+  <div class="sun-frames" role="radiogroup" aria-label="Select a sunset exposure">
+    {% for f in page.frames %}
+      {% assign src = '/images/notes/meishan/' | append: f.frame | append: '.png' | relative_url %}
+      <input type="radio" name="sun-frame" id="sun-{{ f.frame }}" aria-label="{{ f.time }} local time, measured flattening {{ f.measured }}%" {% if f.frame == '170202' %}checked{% endif %}>
+      <label for="sun-{{ f.frame }}" title="{{ f.time }}"><img src="{{ src }}" alt="" width="176" height="176"></label>
+      <div class="sun-panel">
+        <img src="{{ src }}" alt="Solar disc at {{ f.time }} in false colour" width="176" height="176">
+        <dl>
+          <div><dt>Local time</dt><dd>{{ f.time }}</dd></div>
+          <div><dt>Geometric altitude</dt><dd>{{ f.altitude }}°</dd></div>
+          <div class="sun-measurement"><dt>Measured flattening</dt><dd>{{ f.measured }}%</dd></div>
+          <div><dt>Nanjing profile</dt><dd>{{ f.reference }}%</dd></div>
+          <div><dt>Fitted profile</dt><dd>{{ f.fitted }}%</dd></div>
+        </dl>
+      </div>
+    {% endfor %}
+  </div>
+  <figcaption>Select a frame to compare the measured flattening with the two predictions. All six images show the blue channel on the same false-colour scale. The first four are partially saturated.</figcaption>
+</figure>

@@ -1,0 +1,10 @@
+---
+layout: single
+---
+
+{% include notes-styles.html %}
+<div class="note-content">
+  {% include note-meta.html note=page %}
+  {{ content }}
+  <a class="notes-back" href="{{ '/notes/' | relative_url }}">← All notes</a>
+</div>

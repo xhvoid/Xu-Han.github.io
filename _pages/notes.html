@@ -1,0 +1,23 @@
+---
+title: "Notes & small projects"
+permalink: /notes/
+excerpt: "Small projects, experiments and open questions in astronomy and optics."
+---
+
+{% include notes-styles.html %}
+<p class="notes-intro">{{ page.excerpt }}</p>
+{% assign notes = site.pages | where: "layout", "note" | sort: "path" | sort: "date", "first" | reverse %}
+<div class="notes-list">
+  {% for note in notes %}
+    <article class="note-entry">
+      <div>
+        {% include note-meta.html note=note %}
+        <h2><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a></h2>
+        <p>{{ note.excerpt | escape }}</p>
+      </div>
+      {% if note.thumbnail %}
+        <img src="{{ note.thumbnail | relative_url }}" alt="{{ note.thumbnail_alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      {% endif %}
+    </article>
+  {% endfor %}
+</div>

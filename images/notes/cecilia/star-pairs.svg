@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="328" viewBox="0 0 510 328" font-size="16" font-family="Helvetica,Arial,sans-serif" fill="#28414f" role="img" aria-labelledby="title description">
+<title id="title">Do nearby stars shift together?</title><desc id="description">Mean dot product of position residuals for star pairs in the same exposure. Vertical bars show the conditional 95% resampling intervals.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="3.00" y="20.00" text-anchor="start" font-size="16" fill="#28414f" font-weight="600">Mean dot product of position shifts (mas²)</text>
+<text x="55.00" y="52.00" text-anchor="end" font-size="16" fill="#4b606b" font-weight="400">6000</text>
+<line x1="64.00" x2="492.00" y1="47.00" y2="47.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="55.00" y="106.00" text-anchor="end" font-size="16" fill="#4b606b" font-weight="400">3000</text>
+<line x1="64.00" x2="492.00" y1="101.00" y2="101.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="55.00" y="160.00" text-anchor="end" font-size="16" fill="#4b606b" font-weight="400">0</text>
+<line x1="64.00" x2="492.00" y1="155.00" y2="155.00" stroke="#7a8f9a" stroke-width="1.6"/>
+<text x="55.00" y="214.00" text-anchor="end" font-size="16" fill="#4b606b" font-weight="400">−3000</text>
+<line x1="64.00" x2="492.00" y1="209.00" y2="209.00" stroke="#dce5e9" stroke-width="1"/>
+<text x="55.00" y="268.00" text-anchor="end" font-size="16" fill="#4b606b" font-weight="400">−6000</text>
+<line x1="64.00" x2="492.00" y1="263.00" y2="263.00" stroke="#dce5e9" stroke-width="1"/>
+<line x1="64.00" x2="64.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="64.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">0</text>
+<line x1="125.00" x2="125.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="125.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">10</text>
+<line x1="186.00" x2="186.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="186.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">20</text>
+<line x1="247.00" x2="247.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="247.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">30</text>
+<line x1="308.00" x2="308.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="308.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">40</text>
+<line x1="369.00" x2="369.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="369.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">50</text>
+<line x1="430.00" x2="430.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="430.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">60</text>
+<line x1="491.00" x2="491.00" y1="263.00" y2="269.00" stroke="#4b606b" stroke-width="1"/>
+<text x="491.00" y="288.00" text-anchor="middle" font-size="16" fill="#4b606b" font-weight="400">70</text>
+<g><title>0–5′ · 2,493 mas² (-1,265 to 6,127)</title>
+<line x1="79.25" x2="79.25" y1="177.77" y2="44.72" stroke="#00668b" stroke-width="1.8"/>
+<line x1="74.75" x2="83.75" y1="177.77" y2="177.77" stroke="#00668b" stroke-width="1.8"/>
+<line x1="74.75" x2="83.75" y1="44.72" y2="44.72" stroke="#00668b" stroke-width="1.8"/>
+<line x1="64.80" x2="93.70" y1="110.12" y2="110.12" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="79.25" cy="110.12" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>5–10′ · 2,961 mas² (1,059 to 5,215)</title>
+<line x1="109.75" x2="109.75" y1="135.93" y2="61.13" stroke="#00668b" stroke-width="1.8"/>
+<line x1="105.25" x2="114.25" y1="135.93" y2="135.93" stroke="#00668b" stroke-width="1.8"/>
+<line x1="105.25" x2="114.25" y1="61.13" y2="61.13" stroke="#00668b" stroke-width="1.8"/>
+<line x1="95.30" x2="124.20" y1="101.71" y2="101.71" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="109.75" cy="101.71" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>10–15′ · 1,749 mas² (106 to 4,001)</title>
+<line x1="140.25" x2="140.25" y1="153.10" y2="82.97" stroke="#00668b" stroke-width="1.8"/>
+<line x1="135.75" x2="144.75" y1="153.10" y2="153.10" stroke="#00668b" stroke-width="1.8"/>
+<line x1="135.75" x2="144.75" y1="82.97" y2="82.97" stroke="#00668b" stroke-width="1.8"/>
+<line x1="125.80" x2="154.70" y1="123.52" y2="123.52" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="140.25" cy="123.52" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>15–20′ · 1,099 mas² (-357 to 2,501)</title>
+<line x1="170.75" x2="170.75" y1="161.42" y2="109.99" stroke="#00668b" stroke-width="1.8"/>
+<line x1="166.25" x2="175.25" y1="161.42" y2="161.42" stroke="#00668b" stroke-width="1.8"/>
+<line x1="166.25" x2="175.25" y1="109.99" y2="109.99" stroke="#00668b" stroke-width="1.8"/>
+<line x1="156.30" x2="185.20" y1="135.22" y2="135.22" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="170.75" cy="135.22" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>20–30′ · -648 mas² (-1,944 to 481)</title>
+<line x1="216.50" x2="216.50" y1="189.99" y2="146.34" stroke="#00668b" stroke-width="1.8"/>
+<line x1="212.00" x2="221.00" y1="189.99" y2="189.99" stroke="#00668b" stroke-width="1.8"/>
+<line x1="212.00" x2="221.00" y1="146.34" y2="146.34" stroke="#00668b" stroke-width="1.8"/>
+<line x1="186.80" x2="246.20" y1="166.66" y2="166.66" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="216.50" cy="166.66" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>30–40′ · -1,815 mas² (-3,355 to -159)</title>
+<line x1="277.50" x2="277.50" y1="215.40" y2="157.86" stroke="#00668b" stroke-width="1.8"/>
+<line x1="273.00" x2="282.00" y1="215.40" y2="215.40" stroke="#00668b" stroke-width="1.8"/>
+<line x1="273.00" x2="282.00" y1="157.86" y2="157.86" stroke="#00668b" stroke-width="1.8"/>
+<line x1="247.80" x2="307.20" y1="187.67" y2="187.67" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="277.50" cy="187.67" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>40–50′ · -2,169 mas² (-5,238 to 17)</title>
+<line x1="338.50" x2="338.50" y1="249.29" y2="154.70" stroke="#00668b" stroke-width="1.8"/>
+<line x1="334.00" x2="343.00" y1="249.29" y2="249.29" stroke="#00668b" stroke-width="1.8"/>
+<line x1="334.00" x2="343.00" y1="154.70" y2="154.70" stroke="#00668b" stroke-width="1.8"/>
+<line x1="308.80" x2="368.20" y1="194.04" y2="194.04" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="338.50" cy="194.04" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<g><title>50–70′ · 80 mas² (-3,712 to 2,697)</title>
+<line x1="430.00" x2="430.00" y1="221.82" y2="106.46" stroke="#00668b" stroke-width="1.8"/>
+<line x1="425.50" x2="434.50" y1="221.82" y2="221.82" stroke="#00668b" stroke-width="1.8"/>
+<line x1="425.50" x2="434.50" y1="106.46" y2="106.46" stroke="#00668b" stroke-width="1.8"/>
+<line x1="369.80" x2="490.20" y1="153.56" y2="153.56" stroke="#00668b" stroke-width="1.8"/>
+<circle cx="430.00" cy="153.56" r="4.2" fill="#00668b" stroke="#00668b" stroke-width="2.2"/>
+</g>
+<text x="275.00" y="318.00" text-anchor="middle" font-size="16" fill="#28414f" font-weight="600">Angular separation (arcmin)</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="266" viewBox="0 0 510 266" role="img" aria-labelledby="name desc" font-family="Helvetica,Arial,sans-serif" fill="#243b46">
+  <title id="name">Distributed predictive AO · upwind sector</title>
+  <desc id="desc">Wind carries the ground layer from eight auxiliary telescopes towards the main pupil. Their centres are 65 metres from its centre. Positions and pupil are to scale, auxiliary markers enlarged.</desc>
+  <!-- elt48s, 65m_sector. The positive wind axis points right. Scale 5.1 px/m. -->
+  <rect width="510" height="266" rx="5" fill="#f3f7f8"/>
+  <path d="M 65.72 30.56 A331.5 331.5 0 0 0 65.72 235.44" fill="none" stroke="#8aabb7" stroke-width="1.8"/>
+  <g fill="#00668b">
+    <circle cx="65.72" cy="30.56" r="5.6"/>
+    <circle cx="57.81" cy="59.23" r="5.6"/>
+    <circle cx="52.50" cy="88.50" r="5.6"/>
+    <circle cx="49.83" cy="118.13" r="5.6"/>
+    <circle cx="49.83" cy="147.87" r="5.6"/>
+    <circle cx="52.50" cy="177.50" r="5.6"/>
+    <circle cx="57.81" cy="206.77" r="5.6"/>
+    <circle cx="65.72" cy="235.44" r="5.6"/>
+  </g>
+  <circle cx="381" cy="133" r="99.45" fill="#dfedf0" stroke="#327089" stroke-width="2"/>
+  <path d="M67 133H263 M252 126L263 133L252 140" fill="none" stroke="#a54b24" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <g text-anchor="middle" font-size="17">
+    <text x="165" y="115" fill="#91431f">Wind  10 m/s</text>
+    <text x="165" y="162" font-weight="600">≈ 4.5 s</text>
+    <text x="381" y="131" font-size="23" font-weight="600">39 m</text>
+    <text x="381" y="155">Main pupil</text>
+    <text x="117" y="241" fill="#00668b">8 × 0.5 m</text>
+  </g>
+</svg>
